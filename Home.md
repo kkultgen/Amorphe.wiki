@@ -1,0 +1,3 @@
+Welcome to the Amorphe wiki!
+
+Amorphe is a project I've been thinking about for nearly 30 years. A dynamic app that reads the database and generates forms and fields on the fly. This has recently gained more prominence in my thinking as some customers and my current employer retire applications and keep the database in archive mode. It might be nice to have a generic front end to allow exploration of the data.
